@@ -20,3 +20,4 @@ CMakeUserPresets.json
 Brewfile.lock.json
 
 vcpkg.json
+compile_commands.json
